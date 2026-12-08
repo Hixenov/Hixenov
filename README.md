@@ -1,68 +1,44 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7c3aed&height=180&section=header&text=Hixenov&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Creator%20of%20Astra%20Chess&descAlignY=60&descSize=20" width="100%" alt="header" />
-
-<a href="https://github.com/Hixenov">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=520&lines=Building+Astra+Chess+%E2%99%9F;Learning+something+new+every+day;Open+to+ideas+%26+collabs" alt="Typing SVG" />
-</a>
-
-<br/>
-
-![Profile views](https://komarev.com/ghpvc/?username=Hixenov&color=7c3aed&style=flat-square&label=Profile+views)
-![Followers](https://img.shields.io/github/followers/Hixenov?style=flat-square&color=7c3aed&logo=github)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7c3aed&height=180&section=header&text=Hixenov&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Chess%20engine%20%26%20desktop%20apps&descAlignY=60&descSize=20" width="100%" alt="Hixenov: chess engine and desktop apps" />
 
 </div>
 
----
+Hi 👋 I'm from Armenia. I build a chess engine in C++ and desktop apps in Rust. I speak English and Russian.
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=qe9m9a83j7nn7sw001ockripg&cover_image=true&theme=spotify-embed&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false&mode=dark)](https://spotify-github-profile.kittinanx.com/api/view?uid=qe9m9a83j7nn7sw001ockripg&redirect=true)
+## 🚀 Projects
 
-## 👋 About me
+### ♟ [Astra Chess](https://github.com/Hixenov/astra-chess)
 
-- ♟ Currently building: **Astra Chess**
-- 🌱 Learning: **idk**
-- 💬 Speaks English & Russian
-- ⚡ Interested in: **Everything**
+A UCI chess engine in C++17 with multi-core search and its own NNUE training tools. Works with En Croissant, Arena, CuteChess and other UCI interfaces.
 
-## ♟ Astra Chess
+[![Release](https://img.shields.io/github/v/release/Hixenov/astra-chess?style=flat-square&color=7c3aed)](https://github.com/Hixenov/astra-chess/releases/latest)
 
-**Astra Chess** is my main project. 
+### 🎵 [Aria](https://github.com/Hixenov/Aria)
 
-[![Astra Chess](https://github-readme-stats.vercel.app/api/pin/?username=Hixenov&repo=astra-chess&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa)](https://github.com/Hixenov/astra-chess)
+A lightweight native music player in Rust and egui for Windows, macOS and Linux: local library, equalizer, synced lyrics, mini-player and Spotify remote control.
+
+[![Release](https://img.shields.io/github/v/release/Hixenov/Aria?style=flat-square&color=7c3aed)](https://github.com/Hixenov/Aria/releases/latest)
+
+### 📊 [Claude Usage Tray](https://github.com/Hixenov/claude-usage-tray)
+
+A tray app that shows your Claude subscription limits in real time. Windows, macOS and Linux. Unofficial, not affiliated with Anthropic.
 
 ## 🛠 Tech stack
 
-<div align="center">
-
+![C++](https://img.shields.io/badge/C%2B%2B-1e1e2e?style=for-the-badge&logo=cplusplus&logoColor=a78bfa)
+![Rust](https://img.shields.io/badge/Rust-1e1e2e?style=for-the-badge&logo=rust&logoColor=a78bfa)
 ![Python](https://img.shields.io/badge/Python-1e1e2e?style=for-the-badge&logo=python&logoColor=a78bfa)
 ![JavaScript](https://img.shields.io/badge/JavaScript-1e1e2e?style=for-the-badge&logo=javascript&logoColor=a78bfa)
-![TypeScript](https://img.shields.io/badge/TypeScript-1e1e2e?style=for-the-badge&logo=typescript&logoColor=a78bfa)
 ![Git](https://img.shields.io/badge/Git-1e1e2e?style=for-the-badge&logo=git&logoColor=a78bfa)
 ![Linux](https://img.shields.io/badge/Linux-1e1e2e?style=for-the-badge&logo=linux&logoColor=a78bfa)
 
-</div>
-
-<!-- Edit badges: https://shields.io and https://simpleicons.org -->
-
-## 📊 GitHub stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Hixenov&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=7c3aed" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hixenov&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa" alt="top languages" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Hixenov&theme=tokyonight&hide_border=true&background=0d1117&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa" alt="streak" />
-
-</div>
-
 ## 📫 Get in touch
 
-<div align="center">
+[![Email](https://img.shields.io/badge/Email-1e1e2e?style=for-the-badge&logo=gmail&logoColor=a78bfa)](mailto:ghovs3p@duck.com)
 
-[![Email](https://img.shields.io/badge/Email-1e1e2e?style=for-the-badge&logo=gmail&logoColor=a78bfa)](ghovs3p@duck.com)
+## 🎧 Now playing
 
-</div>
+[![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=qe9m9a83j7nn7sw001ockripg&cover_image=true&theme=spotify-embed&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false&mode=dark)](https://spotify-github-profile.kittinanx.com/api/view?uid=qe9m9a83j7nn7sw001ockripg&redirect=true)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:0d1117&height=100&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:0d1117&height=100&section=footer" width="100%" alt="" />
