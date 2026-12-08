@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7c3aed&height=180&section=header&text=Hixenov&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Chess%20engine%20%26%20desktop%20apps&descAlignY=60&descSize=20" width="100%" alt="Hixenov: chess engine and desktop apps" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7c3aed&height=180&section=header&text=Hixenov&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Chess%20engine%20and%20desktop%20apps&descAlignY=60&descSize=20" width="100%" alt="Hixenov: chess engine and desktop apps" />
+
+<a href="https://github.com/Hixenov">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=520&lines=Building+Astra+Chess+%E2%99%9F;Learning+something+new+every+day;Open+to+ideas+%26+collabs" alt="Typing SVG" />
+</a>
 
 </div>
 
@@ -24,6 +28,8 @@ A lightweight native music player in Rust and egui for Windows, macOS and Linux:
 
 A tray app that shows your Claude subscription limits in real time. Windows, macOS and Linux. Unofficial, not affiliated with Anthropic.
 
+[![Release](https://img.shields.io/github/v/release/Hixenov/claude-usage-tray?style=flat-square&color=7c3aed)](https://github.com/Hixenov/claude-usage-tray/releases/latest)
+
 ## 🛠 Tech stack
 
 ![C++](https://img.shields.io/badge/C%2B%2B-1e1e2e?style=for-the-badge&logo=cplusplus&logoColor=a78bfa)
@@ -33,9 +39,26 @@ A tray app that shows your Claude subscription limits in real time. Windows, mac
 ![Git](https://img.shields.io/badge/Git-1e1e2e?style=for-the-badge&logo=git&logoColor=a78bfa)
 ![Linux](https://img.shields.io/badge/Linux-1e1e2e?style=for-the-badge&logo=linux&logoColor=a78bfa)
 
+## 📊 GitHub stats
+
+<div align="center">
+
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hixenov&theme=tokyonight" alt="GitHub stats" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hixenov&theme=tokyonight" alt="Top languages by commit" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=Hixenov&theme=tokyonight&hide_border=true&background=0d1117&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa" alt="Commit streak" />
+
+</div>
+
 ## 📫 Get in touch
 
+<div align="center">
+
 [![Email](https://img.shields.io/badge/Email-1e1e2e?style=for-the-badge&logo=gmail&logoColor=a78bfa)](mailto:ghovs3p@duck.com)
+
+</div>
 
 ## 🎧 Now playing
 
